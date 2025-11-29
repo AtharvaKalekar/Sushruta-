@@ -1,0 +1,78 @@
+export const mockPatients = [
+  {
+    id: 1,
+    name: 'John Doe',
+    age: 45,
+    gender: 'Male',
+    diagnosis: 'Hypertension',
+    admissionDate: '2024-01-15',
+    status: 'Stable',
+    bloodType: 'O+',
+    heartRate: 72,
+    bloodPressure: '130/85',
+    temperature: 98.6,
+    medicalHistory: 'Patient has a history of hypertension for the past 5 years. Currently on medication: Lisinopril 10mg daily. No known allergies. Last checkup showed controlled blood pressure levels.',
+    pastMedications: ['Lisinopril 10mg', 'Aspirin 81mg']
+  },
+  {
+    id: 2,
+    name: 'Jane Smith',
+    age: 32,
+    gender: 'Female',
+    diagnosis: 'Type 2 Diabetes',
+    admissionDate: '2024-01-18',
+    status: 'Stable',
+    bloodType: 'A+',
+    heartRate: 68,
+    bloodPressure: '120/80',
+    temperature: 98.4,
+    medicalHistory: 'Diagnosed with Type 2 Diabetes 3 years ago. Well-controlled with medication and diet. Regular monitoring of blood glucose levels. No complications reported.',
+    pastMedications: ['Metformin 500mg', 'Glipizide 5mg']
+  },
+  {
+    id: 3,
+    name: 'Robert Johnson',
+    age: 58,
+    gender: 'Male',
+    diagnosis: 'Acute Myocardial Infarction',
+    admissionDate: '2024-01-20',
+    status: 'Critical',
+    bloodType: 'B+',
+    heartRate: 95,
+    bloodPressure: '145/95',
+    temperature: 99.2,
+    medicalHistory: 'Patient presented with chest pain and shortness of breath. ECG showed ST elevation. Emergency cardiac catheterization performed. Currently in ICU for monitoring.',
+    pastMedications: ['Atorvastatin 20mg', 'Clopidogrel 75mg', 'Aspirin 100mg']
+  },
+  {
+    id: 4,
+    name: 'Sarah Williams',
+    age: 28,
+    gender: 'Female',
+    diagnosis: 'Pneumonia',
+    admissionDate: '2024-01-22',
+    status: 'Stable',
+    bloodType: 'AB+',
+    heartRate: 88,
+    bloodPressure: '118/75',
+    temperature: 100.4,
+    medicalHistory: 'Patient admitted with symptoms of pneumonia. Chest X-ray confirmed lower lobe infection. Responding well to antibiotic treatment. Oxygen saturation stable.',
+    pastMedications: ['Azithromycin 500mg', 'Ibuprofen 400mg']
+  },
+  {
+    id: 5,
+    name: 'Michael Brown',
+    age: 67,
+    gender: 'Male',
+    diagnosis: 'Chronic Kidney Disease',
+    admissionDate: '2024-01-19',
+    status: 'Critical',
+    bloodType: 'O-',
+    heartRate: 82,
+    bloodPressure: '160/100',
+    temperature: 98.8,
+    medicalHistory: 'Stage 3 CKD with declining kidney function. Regular dialysis scheduled. Monitoring electrolyte levels and fluid balance. Family history of kidney disease.',
+    pastMedications: ['Furosemide 40mg', 'Enalapril 10mg', 'Calcium Carbonate 500mg']
+  }
+];
+
